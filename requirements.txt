@@ -2,6 +2,7 @@ fastapi
 uvicorn
 requests
 pytest
+pytest-mock
 httpx
 flake8
 mypy
